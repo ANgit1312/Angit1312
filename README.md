@@ -1,12 +1,10 @@
 👋 Hi, I'm Ankit Mittal
 
-CS Undergrad • AI/ML Engineer • Data Science & Pyhton Backend Developer 
+CS Undergrad • AI/ML • Data Engineering & Pyhton Backend Developer 
 
 🚀 About Me
 
 🎓 Computer Science Undergraduate
-
-🤖 Passionate about AI, ML, NLP, Computer Vision & Data Engineering
 
 🧪 Completed a 2-month Research Internship at IIT Roorkee in the AI/ML domain
 
